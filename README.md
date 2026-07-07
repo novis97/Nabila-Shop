@@ -180,7 +180,7 @@ Saat link TikTok sudah tersedia, ubah `#` menjadi URL resmi TikTok.
 Edit:
 
 ```js
-siteUrl: "https://nabilashop-surabaya.com"
+siteUrl: "https://nabilashop.my.id"
 ```
 
 di:

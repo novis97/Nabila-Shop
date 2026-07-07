@@ -12,7 +12,7 @@ export const business = {
   gofood: "https://gofood.link/a/M7177zj",
   grabfood: "https://r.grab.com/g/2-1-6-C23GJ2JJFCEWAE",
   tiktok: "#",
-  siteUrl: "https://nabilashop-surabaya.com",
+  siteUrl: "https://nabilashop.my.id",
   tagline: "Frozen Food, Cake & Cookies Homemade di Surabaya",
   shortDescription:
     "Nabila Shop adalah usaha homemade food di Surabaya yang menyediakan frozen food non-UPF, cake, cookies, picnic roll, kue kering, dessert, fruit tart, snack box, hampers, birthday cake, dan corporate gift.",
